@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # tubesprak
 
 A new Flutter project.
@@ -14,3 +15,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Kebabku
+Aplikasi kebabku yaitu pemesanan kebab online untuk pick up di toko.
+>>>>>>> 6e43279f3da9be369531e658c72cc4ee691d882c
